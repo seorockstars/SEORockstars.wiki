@@ -13,13 +13,13 @@ These are GAME-CHANGERS that will ROCK YOUR WORLD!
 
 Dear SEO Extraordinaire,
 
-Let's get real ...theory of bullshit.</span> <span class='wordai-block rewrite-block' data-id='3'> src="https://seorockstars.us/images/text-img-1.png"/>
+Let's get real ...theory of bullshit.
 
 I confess that I enjoy hearing the "science of SEO"... I listen to Google conspiracy theories... I am more interested in the latest search engine gossip than Orange is the New Black...
 
 However, I don't base any of my rankings on theory and gossip. I also don't base mine around my business because it is all pointless.
 
-My SEO strategy is only based on what has been tested and proven. "/> src="https://seorockstars.us/images/text-img-2.png"/>
+My SEO strategy is only based on what has been tested and proven.
 
 Panda began destroying web businesses and stealing their profits in 2011. It's been a SEO bloodbath. But unlike the thousands of SEO gurus who have left or the dozen that have appeared since then, my friends and I have survived and are STILL HERE. And..
 
